@@ -1,0 +1,2 @@
+# No external dependencies required.
+# Python's built-in http.server module is used.
